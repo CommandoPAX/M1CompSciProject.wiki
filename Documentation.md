@@ -1,5 +1,5 @@
 # **Config_Loader**()
-## **__init__** (self)
+## **init** (self)
 
 The initialization function is responsible for loading the related json file with the problem parameters.
 
@@ -22,3 +22,20 @@ The json files obey the following formats (Sod Problem) :
 }
 
 ```
+
+# Conservative_State_Solver
+
+## **U_next** (U : numpy.array, dx : float, intercell : str = "LF")
+
+Uses the state of the physical system at a time t to calculate the state at the time t + delta_t(U[:, 1], a_(U[:, 2], U[:, 0]),dx).
+U = array([rho_i, u_i, P_i]) where i is the cell index, with this convention, `U[:, 0]` is every density, `U[:, 1]` every speed, `U[:, 2]` every pressure.
+
+**Returns : numpy.array**
+
+# Physics
+
+## **P_** (rho : numpy.array, K : float)
+
+Computes the pressure using the polytropic equation of state with exponent gamma.
+
+**Returns :** `K * np.pow(rho,gamma)`
