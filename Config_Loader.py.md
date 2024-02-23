@@ -1,9 +1,9 @@
-# *class* **Config_Loader**()
-## *function* **__init__** (self)
+# **Config_Loader**()
+## **__init__** (self)
 
 The initialization function is responsible for loading the related json file with the problem parameters.
 
-## *function* **generate_new_config**(self, ...)
+## **generate_new_config**(self, ...)
 
 This function generates a json file containing the problem parameters using user inputs.
 The json files obey the following formats (Sod Problem) :
